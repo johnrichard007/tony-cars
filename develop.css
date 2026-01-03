@@ -1,0 +1,11 @@
+.logo{
+    color: white;
+    font-size: larger;
+   img{
+    border-radius: 50%;
+   }
+}
+body{
+    background-image:url(OIP.webp);
+    background-size: cover;
+}
